@@ -13,7 +13,7 @@ export default function App() {
         <ScrollView>
           <Card title={"Card number 1"} description={"desc of card"}/>
           <Card title={"Card B"} description={"This one should be B"}/>
-          <Card />
+          <Card title={"Card D"} description={"The third card should be D"}/>
           <Card />
           <Card />
           <Card />
