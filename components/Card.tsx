@@ -20,6 +20,6 @@ export const Card = ({ description, title }: CardProps) => {
 };
 
 const styles = {
-  cardContainer: `bg-white h-[400] m-5 p-5 rounded-xl`,
+  cardContainer: `bg-slate h-[450] m-5 p-5 rounded-xl`,
   cardText: `text-2xl`,
 };
