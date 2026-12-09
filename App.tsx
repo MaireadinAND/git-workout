@@ -1,0 +1,29 @@
+import { SafeAreaContainer } from 'components/SafeAreaContainer';
+import './global.css';
+import { Card } from 'components/Card';
+
+import { ScrollView } from 'react-native';
+import FlatlistExample from 'components/FlatlistExample';
+
+export default function App() {
+  return (
+    <>
+      <SafeAreaContainer>
+        {/* <FlatlistExample /> */}
+        <ScrollView>
+          <Card title={"Card number 1"} description={"desc of card"}/>
+          <Card />
+          <Card />
+          <Card />
+          <Card />
+          <Card />
+          <Card />
+          <Card />
+          <Card />
+          <Card />
+        </ScrollView>
+      </SafeAreaContainer>
+    </>
+  );
+}
+
