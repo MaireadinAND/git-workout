@@ -12,7 +12,7 @@ export default function App() {
         {/* <FlatlistExample /> */}
         <ScrollView>
           <Card title={"Card number 1"} description={"desc of card"}/>
-          <Card />
+          <Card title={"Card A"} description={"This one should be A"}/>
           <Card />
           <Card />
           <Card />
